@@ -47,7 +47,7 @@ $ pybombs prefix init ~/pybombs/bladeRF -a bladeRF -R gnuradio-default
 
 
 
-NB: If you are using MX Linux, or the last command fails with a <code>CMake Error</code> with message <code>pybind11 version 2.2.4 < 2.4</code> try the following commands:
+NB: If you are using MX Linux, or the last command fails with <code>CMake Error</code> message <code>pybind11 version 2.2.4 < 2.4</code> try the following commands:
 
 <pre>
 sudo apt remove pybind11-dev python3-pybind11 
